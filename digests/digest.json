@@ -1,5 +1,20 @@
 {
   "date_label": "2026-12-07",
-  "slot": "evening",
-  "items": []
+  "slot": "morning",
+  "items": [
+    {
+      "title_en": "Senior Admissions Counselor in North Manchester, IN for Manchester University - National Association for College Admission Counseling (NACAC)",
+      "summary_en": "Senior Admissions Counselor in North Manchester, IN for Manchester University National Association for College Admission Counseling (NACAC)",
+      "summary_zh": "美国全国大学招生咨询协会（NACAC）发布曼彻斯特大学高级招生顾问职位招聘信息，反映该校正在加强招生团队建设。此类招聘动态通常与招生策略调整相关，可能影响未来录取审核效率与沟通质量，对国际生而言需关注该校招生政策及录取趋势变化。",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBaN0NGaTlTQjdGQXJvTGlZc3czQ0U0N1ExRWdSakM0ZDFSWXlCejBiQWx4NnZOLWRjRG0tdUdrOXFPYTNSckRxZGthTWtDd2twUGtsRzNQVUUxb3NMU20xXzZURQ?oc=5",
+      "source_name": "NACAC",
+      "source_type": "policy",
+      "country_id": "us",
+      "country_name": "United States",
+      "country_flag": "🇺🇸",
+      "category": "Education admissions",
+      "score": 41.0,
+      "action_advice": "顾问建议：提醒学生和家长持续关注目标院校招生团队变动及官方发布的录取数据与政策更新，及时调整申请策略。"
+    }
+  ]
 }
