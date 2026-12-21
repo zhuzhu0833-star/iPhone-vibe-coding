@@ -1,76 +1,34 @@
 {
-  "date_label": "2026-12-21",
-  "slot": "morning",
+  "date_label": "2026-12-22",
+  "slot": "evening",
   "items": [
     {
-      "title_en": "Dean's International Student Scholarship - Spring Start - College Board",
-      "summary_en": "Dean's International Student Scholarship - Spring Start College Board",
-      "summary_zh": "美国大学理事会发布春季入学的院长国际学生奖学金信息，属于面向国际学生的招生资助项目。该奖学金为春季入学的国际生提供学费减免机会，有助于降低留学成本、提升录取吸引力。",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdDdMbzdFeFp3UmEtU2lMcWRnNkZUY0FvZnZ1MTZkWnRCQV9YZVJxX3pqb1JsWEpOd0pHWU1abmJISTROQ0lKLWtxUllMbEtwS3N2ejBjY3ZlUWRwTlg2TElUYld6WV9RbmtLZFJubXQ2N2JvNWhGWHhiTDdnN20zN0djdFRTVkZfQXJCdUM4d0stQVgxNkg3RUtwZllfYU4yX1p3ag?oc=5",
-      "source_name": "College Board",
-      "source_type": "policy",
-      "country_id": "us",
-      "country_name": "United States",
-      "country_flag": "🇺🇸",
-      "category": "Education admissions",
-      "score": 55.0,
-      "action_advice": "顾问建议：提醒有意春季入学的学生尽快核查目标院校该奖学金的申请截止日期与资格要求，并同步准备申请材料。"
-    },
-    {
-      "title_en": "Marshall Scholarship - Penn CURF",
-      "summary_en": "Marshall Scholarship Penn CURF",
-      "summary_zh": "宾夕法尼亚大学CURF发布马歇尔奖学金（Marshall Scholarship）相关信息，该奖学金面向美国学生赴英国攻读研究生，属于校内升学指导资源。该信息主要涉及美国本土学生的奖学金申请机会，对国际生招生政策、学费或录取趋势无直接影响。",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMENHVjFRQ0RhYW12eEFUUHEtNVRmaFFodGdVc1ZiWFhGQXhiVGEwZERVajZoZFp4NEtpOFd0X0VyU1ZZMTVxSTdETVFhYWR3SFN4bENad0xSNjFEdFhRT3NyLTRxaVp2c0l3WTBWNHlaY0I3WW1ZS01mVEV3LTFlS05OVQ?oc=5",
-      "source_name": "University of Pennsylvania",
+      "title_en": "The International Catacomb Society Shohet Scholars Grant Application Deadline February 1, 2027 - Brown University",
+      "summary_en": "The International Catacomb Society Shohet Scholars Grant Application Deadline February 1, 2027 Brown University",
+      "summary_zh": "布朗大学发布国际地下墓穴协会Shohet学者资助项目信息，申请截止日期为2027年2月1日。该项目面向相关研究领域学者，国际学生可关注其资助机会，但需注意截止时间较早，应提前准备申请材料。",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONGtVU0ptVGtEd1pISm1BOElQc3FQYTlpVUFucVlYdm96Wm1heDdwNmRQX0N1eU9VaWZUWEt0dFhqWFJBbGswbWpUZHkxMWM2dmtYVlQ3anZwUjI3MDByZzNHWS04VnpsVjNQX2hocF9RM21nWkN6eGUybHZ4MTRTSG5ab0ZKbDdTZ1BYSl9QVXgwYlVha3pidUhYajJJV0hUR2VhNERGYlFYRE9jT0RNam93eE5GRG0wNHBVTzRac1N6WVJtdVJ4T3U4XzRIc2x5Qm5xMk5XcldYeWQxSkE?oc=5",
+      "source_name": "Brown University",
       "source_type": "university",
       "country_id": "us",
       "country_name": "United States",
       "country_flag": "🇺🇸",
       "category": "University admissions",
-      "score": 55.0,
-      "action_advice": "顾问建议：提醒有意赴英读研的学生关注马歇尔奖学金的申请资格与截止时间，并核实自身国籍是否符合申请条件。"
+      "score": 56.0,
+      "action_advice": "顾问建议：提醒有意申请该资助的学生尽早确认资格要求并提前准备材料，在2027年2月1日前完成提交。"
     },
     {
-      "title_en": "UWA Coursework Scholarship Conditions - The University of Western Australia",
-      "summary_en": "UWA Coursework Scholarship Conditions The University of Western Australia",
-      "summary_zh": "西澳大学（UWA）发布了授课型课程奖学金的条件说明，明确了奖学金申请与维持所需满足的资格要求。该政策主要涉及奖学金资格审核标准，国际学生需据此确认自身是否符合条件，可能影响其学费负担与录取后的奖学金获取。",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcFRTWkRaNjNtOTliV0ZMbzNBOWpycWZDUEFLLXdZOGQzZXhZSTBTWGltXzBHMXFUR19MYXlwYTFzSzUtNGNGaDNBTjRMUUNYNTZ1NFVHV0ZzbWRwVW0xdl9lbGtUU3dieHBkOWJxRGFwVTAteGx1U1FSXy1vQ25LX2xjYUF4N1VVeHJWOWJTRWstVkpZV0prSDVn?oc=5",
-      "source_name": "University of Western Australia",
-      "source_type": "university",
+      "title_en": "Immigration and citizenship Website - Immigration and citizenship Website",
+      "summary_en": "Immigration and citizenship Website Immigration and citizenship Website",
+      "summary_zh": "澳大利亚内政部移民与公民事务网站本期未发布新的政策变动或申请截止日调整信息，签证与工签政策、材料要求及审理时效均无更新。对国际学生而言，当前暂无需要立即应对的新规，但仍需以官网最新公告为准。",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaXhaWlNmQVk4YWpBRmZFYWpZck1TWjhwaTZZc21vcFhRRUx5S2M0eFFZSndtanhKaDNKWjJ4VlZjZklNaVhDQzM4UW51blY0ZW9oTU95SWg2MWhKdnBQQ09DMF93Mi14dHhseVAxTmZqMDZ5M1A2Qk1la2Y0dTU0UUVscU94UXBJcnpZ?oc=5",
+      "source_name": "Department of Home Affairs",
+      "source_type": "immigration",
       "country_id": "au",
       "country_name": "Australia",
       "country_flag": "🇦🇺",
-      "category": "University admissions",
-      "score": 55.0,
-      "action_advice": "顾问建议：提醒有意申请西澳大学的学生及家长仔细核对奖学金条件细则，提前准备成绩与材料，并在递交申请前确认是否满足维持奖学金的各项要求。"
-    },
-    {
-      "title_en": "Event - Community Hub - National Association for College Admission Counseling (NACAC)",
-      "summary_en": "Event - Community Hub National Association for College Admission Counseling (NACAC)",
-      "summary_zh": "NACAC（美国大学招生咨询协会）发布社区中心活动信息，属于招生咨询与行业交流类动态，未披露具体招生数据或政策变更。对国际生而言，此类活动通常涉及美国大学招生趋势、录取政策解读及顾问专业交流，可作为了解最新招生动向的渠道。",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WTVNDYVFoQW1seVlkY0hOb0JZMkE5dEg2UXItemFnTjk0aURvV2l0T1laLW5CY2FXcTBYeDRaZzJheE1GbmZKTHRoX2ZWWVJvUHdJWlM2MlNKMkp3VVVqMXhBMWkwOGc?oc=5",
-      "source_name": "NACAC",
-      "source_type": "policy",
-      "country_id": "us",
-      "country_name": "United States",
-      "country_flag": "🇺🇸",
-      "category": "Education admissions",
-      "score": 39.0,
-      "action_advice": "顾问建议：提醒学生和家长关注NACAC官方活动与资源更新，及时获取美国大学招生政策与录取趋势信息，并结合自身申请规划做针对性准备。"
-    },
-    {
-      "title_en": "中国 石油 大学（华东 - 教育部留学服务中心网上服务大厅",
-      "summary_en": "中国 石油 大学（华东 教育部留学服务中心网上服务大厅",
-      "summary_zh": "该条目来自教育部留学服务中心学历认证服务页面，标题指向中国石油大学（华东），但摘要信息不完整，未披露具体政策或招生数据变化。对国际生的直接影响尚不明确，需核实是否为该校学历认证相关公告。",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcUQwa2F5M0pHZXhxeVRkSzV0eG1fUjRRcGlMMDlKQTZnemFwbWhCMVFfUllZeWpXRXdCLVloZF9YTzVEXzRyVUFWY1hDREMtN1NzZHhTdUswWEhMLXh6Nk9yU2ZoNnJhQ1JVVFJUVWdXUGE5YU1IOVhKakI5d1RNR3c5OGwtaXc0MlgzdTBsWjVESHZVUFJv?oc=5",
-      "source_name": "CSCSE 学历认证服务",
-      "source_type": "policy",
-      "country_id": "cn",
-      "country_name": "China",
-      "country_flag": "🇨🇳",
       "category": "Immigration policy",
-      "score": 37.0,
-      "action_advice": "顾问建议：提醒学生和家长以留服中心官网原始公告为准，核实中国石油大学（华东）学历认证的具体要求与办理流程，勿依据标题推断政策变化。"
+      "score": 5.0,
+      "action_advice": "顾问建议：提醒学生和家长定期查看澳大利亚内政部官网，确认签证申请截止日、材料清单及审理时效的最新要求，避免因信息滞后影响申请。"
     }
   ]
 }
