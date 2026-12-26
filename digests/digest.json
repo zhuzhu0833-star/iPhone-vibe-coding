@@ -1,48 +1,34 @@
 {
-  "date_label": "2026-12-26",
-  "slot": "morning",
+  "date_label": "2026-12-27",
+  "slot": "evening",
   "items": [
     {
-      "title_en": "INTERNATIONAL STUDENT - Universiti Malaya",
-      "summary_en": "INTERNATIONAL STUDENT Universiti Malaya",
-      "summary_zh": "马来亚大学发布国际学生相关页面，属于该校国际生政策信息入口，但摘要未披露具体招生数据、学费或录取规则变化。对国际生的实际影响需以该校官方页面最新内容为准。",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ON2JQUFFyUGctNWY4M29XZXpSWlgtWWxSOC1kMjhIYmtwZmdpX3VzcUs5STNQTjFHNjE1aUFRaWVaYUNqVVhBRnllYXlUbE9HM0NiREdiaVY?oc=5",
-      "source_name": "University of Malaya",
-      "source_type": "university",
-      "country_id": "my",
-      "country_name": "Malaysia",
-      "country_flag": "🇲🇾",
-      "category": "University policy",
-      "score": 50.0,
-      "action_advice": "顾问建议：提醒学生和家长直接查阅马来亚大学官网国际学生页面，核实申请要求、学费及截止日期，勿依赖二手信息。"
-    },
-    {
-      "title_en": "武汉理工大学举办2026年第二期“平安留学”行前培训会 - 教育部留学服务中心网上服务大厅",
-      "summary_en": "武汉理工大学举办2026年第二期“平安留学”行前培训会 教育部留学服务中心网上服务大厅",
-      "summary_zh": "武汉理工大学举办2026年第二期“平安留学”行前培训会，属于教育部留学服务中心“平安留学”行前教育体系的一部分，旨在强化出国留学人员的安全意识与风险防范能力。该活动本身不涉及招生名额或签证政策变化，但反映出官方持续加强留学行前安全指导的趋势，对计划出国的国际学生而言，行前培训与安全备案的重要性进一步提升。",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZTFGVkhiLVBrSS0xd0luWFlnQWRISGRweUdManI3aENJSzc2ZXlkOUhNekVSWFk4ZmpnaF9ta0JOYmgwRjRQLTl2dFBVbWZoQTBLSlh0N2swZ1g2a3N0bWIwTFpKTHBvQzk2dEdUWE52elJUZnhmN2dXNFUtbTh6Xw?oc=5",
-      "source_name": "教育部留学服务中心 CSCSE",
-      "source_type": "policy",
-      "country_id": "cn",
-      "country_name": "China",
-      "country_flag": "🇨🇳",
+      "title_en": "Chinese students say expanded US visa restriction has left hundreds in limbo - The PIE News",
+      "summary_en": "Chinese students say expanded US visa restriction has left hundreds in limbo The PIE News",
+      "summary_zh": "美国扩大签证限制措施后，数百名中国学生陷入身份与学业不确定状态，部分学生面临签证被撤销或无法续签的风险。该政策变化直接影响在美及拟赴美中国学生的签证审理与入境安排，申请截止日和材料审理时效也可能受到波及。",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWlFUb1Q2TGl1TjM4cFRjREg1TFFIWmNvRFZ0RTU5QTJpWHJ0ZjZpdG9OdXp2Nk9KUDdHa1d4aE1wdHBPWWVmNUNrZnZWOUhyNGxaYUtnTm10R1J4ZkZVbmRvVXNTWFpLNWRpLTVIdVl2bnRtS29Qek03T0lkaUtjNm5ubHhFdUY0aFc0UG10S2xiX0I2cURLZDJBeEk2YXIwdlE?oc=5",
+      "source_name": "The PIE News",
+      "source_type": "media",
+      "country_id": "global",
+      "country_name": "International",
+      "country_flag": "🌍",
       "category": "Immigration policy",
-      "score": 37.0,
-      "action_advice": "顾问建议：提醒已获录取的学生及家长关注教育部留学服务中心“平安留学”行前培训安排，按要求参加并留存培训记录，同时提前了解目的国安全与应急联络信息。"
+      "score": 35.0,
+      "action_advice": "顾问建议：立即提醒已获签或待签学生核查签证状态与SEVIS记录，并提前准备备选入学方案和材料补交时间表，避免因审理延误错过截止日。"
     },
     {
-      "title_en": "HSI, interagency partners conduct STEM OPT compliance operation in National Capital Region - ICE | U.S. Immigration and Customs Enforcement (.gov)",
-      "summary_en": "HSI, interagency partners conduct STEM OPT compliance operation in National Capital Region ICE | U.S. Immigration and Customs Enforcement (.gov)",
-      "summary_zh": "美国国土安全调查局（HSI）联合多部门在首都圈开展STEM OPT合规执法行动，重点核查留学生在毕业后实习期间的雇主真实性、岗位与专业相关性及报告义务履行情况。此举显示美国对OPT阶段合规审查趋严，国际学生若存在挂靠、虚假雇佣或未及时更新信息，可能面临身份风险。",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdHdobXR6a3N6WU5uR3dUeDZyVzZLT1UzN1c4TTJaUEVfOXhwUlZaQk5UdVNxVHF6YnQ0M1pyQ3J6NnEzbXh2YnFCTTczRVNIelN6YmgyZ21SRVVuVGRoeUxJeVNNb2kwNjlwa3hBNVJrVVBlRGNlVmtzMTVUWDNzUHd3ZUNWemRjVkl3VlZzUnBDcHVWcHppS1kwd0gzWFVYOUZzMVVSSl9NVXplWHJ4YmlXTQ?oc=5",
-      "source_name": "SEVP / ICE",
-      "source_type": "policy",
-      "country_id": "us",
-      "country_name": "United States",
-      "country_flag": "🇺🇸",
-      "category": "Post-graduation work rights",
-      "score": 37.0,
-      "action_advice": "顾问建议：提醒正在或计划使用STEM OPT的学生务必确保雇主真实、岗位与专业相关，并按时向学校DSO和SEVP更新雇主信息与地址变更，避免任何形式的挂靠或信息不实。"
+      "title_en": "Immigration and citizenship Website - Immigration and citizenship Website",
+      "summary_en": "Immigration and citizenship Website Immigration and citizenship Website",
+      "summary_zh": "澳大利亚内政部移民与公民事务网站本期未发布新的政策或招生变化信息，原文摘要仅为网站名称，无实质内容可供解读。对国际学生而言，本期无新增申请截止日、签证与工签政策或审理时效方面的变动。",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRE5nTnR6VjVHZkF6VE85YjdpSTk1ZEdONDNMM21TREFFN050N3VHa0Y3ZVdfVWZiSE9FNXd4ZEtSdXltZWU5U2JIVGdZVll0ZFlpVEZvREpwZ3JzMy1hbGpVY3FmYVFsYjYtZmRKY19aR29WS29uYUhRWEZsdHJ3ajNZS0VEbFZzWENWRUtmY1NBeDVmc0puMkhRRHRXNVRmcENmWlhuQURtMWJudzVKM09xVjJENkhxQWpXZU53aC1OSC1v?oc=5",
+      "source_name": "Department of Home Affairs",
+      "source_type": "immigration",
+      "country_id": "au",
+      "country_name": "Australia",
+      "country_flag": "🇦🇺",
+      "category": "Immigration policy",
+      "score": 5.0,
+      "action_advice": "顾问建议：提醒学生和家长以澳大利亚内政部官网为准，持续关注后续签证与工签政策更新，勿依据本期无实质内容的摘要做决策。"
     }
   ]
 }
