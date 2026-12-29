@@ -1,26 +1,12 @@
 {
-  "date_label": "2026-12-29",
-  "slot": "morning",
+  "date_label": "2026-12-30",
+  "slot": "evening",
   "items": [
     {
-      "title_en": "Graduate Admission Counselor (Student Services Professional II) - National Association for College Admission Counseling (NACAC)",
-      "summary_en": "Graduate Admission Counselor (Student Services Professional II) National Association for College Admission Counseling (NACAC)",
-      "summary_zh": "详情请参阅原文链接：Graduate Admission Counselor (Student Services Professional II) - National Association for College Admission Counseling (NACAC)",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaXdyUUhSMk93aXo2TVJiTmN2QjIzYURjNEcxLTRVRkt1YU5WdEVuaWpYbVVEdGJnNnI3NTViTEg0UDg0T2VNS0ZtUFpxYnNBb01ZdzU3VHh2ZmJzcS1ndnIwQkhJZ3l6a3RlNVFaa0twazJvN1JKYnNuM0pFYkNrX3Q3T1l3LWxwaEdKQ05DTUpLTFpoOXdxeTBSd0IxUzc5ZGZGaThLWQ?oc=5",
-      "source_name": "NACAC",
-      "source_type": "policy",
-      "country_id": "us",
-      "country_name": "United States",
-      "country_flag": "🇺🇸",
-      "category": "Education admissions",
-      "score": 39.0,
-      "action_advice": "请关注原文细则，并提醒在途学生核对材料与时间节点。"
-    },
-    {
-      "title_en": "关于征询2027年度在京用人单位接收留学人员需求计划的通知 - 教育部留学服务中心网上服务大厅",
-      "summary_en": "关于征询2027年度在京用人单位接收留学人员需求计划的通知 教育部留学服务中心网上服务大厅",
-      "summary_zh": "详情请参阅原文链接：关于征询2027年度在京用人单位接收留学人员需求计划的通知 - 教育部留学服务中心网上服务大厅",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcVpFVWtEZXFwZTBTdmZpXzlRT09hTmFLV2M0eXZ0VWdwcDhWTElyZnhXTzFCS1MzQldabmRTYXlXTTQ2TUd2U2RUM0l2a3VJLXpiS09CdDV3Y2dSRnZlOWVLNGtDMkMtY3ZCdmFqZm0xUEVzWEQyeVFxcnJuZkxiemxQczhLbEMtQ2lORzFZck93Vm02?oc=5",
+      "title_en": "留学数字档案核验服务 - 中国留学网",
+      "summary_en": "留学数字档案核验服务 中国留学网",
+      "summary_zh": "教育部留学服务中心（CSCSE）在中国留学网推出留学数字档案核验服务，用于核验留学人员的学历学位等档案信息。该服务属于材料与审理时效类政策更新，有助于简化留学回国人员的学历认证与档案核验流程，对国际学生回国就业、落户及继续深造的材料准备有直接影响。",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBPY3NLMFFuYTFvb2dzZG1vR0lpRzZOdXlIYWJlVmNvNDF2Y1ZQZ2k4MkV2X0tHa1dCYk9kTmNhclJsR1Y5ZXo4?oc=5",
       "source_name": "教育部留学服务中心 CSCSE",
       "source_type": "policy",
       "country_id": "cn",
@@ -28,35 +14,7 @@
       "country_flag": "🇨🇳",
       "category": "Immigration policy",
       "score": 37.0,
-      "action_advice": "请关注原文细则，并提醒在途学生核对材料与时间节点。"
-    },
-    {
-      "title_en": "关于征询2027年度在京用人单位接收留学人员需求计划的通知 - 教育部留学服务中心网上服务大厅",
-      "summary_en": "关于征询2027年度在京用人单位接收留学人员需求计划的通知 教育部留学服务中心网上服务大厅",
-      "summary_zh": "详情请参阅原文链接：关于征询2027年度在京用人单位接收留学人员需求计划的通知 - 教育部留学服务中心网上服务大厅",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcVpFVWtEZXFwZTBTdmZpXzlRT09hTmFLV2M0eXZ0VWdwcDhWTElyZnhXTzFCS1MzQldabmRTYXlXTTQ2TUd2U2RUM0l2a3VJLXpiS09CdDV3Y2dSRnZlOWVLNGtDMkMtY3ZCdmFqZm0xUEVzWEQyeVFxcnJuZkxiemxQczhLbEMtQ2lORzFZck93Vm02?oc=5",
-      "source_name": "CSCSE 学历认证服务",
-      "source_type": "policy",
-      "country_id": "cn",
-      "country_name": "China",
-      "country_flag": "🇨🇳",
-      "category": "Immigration policy",
-      "score": 37.0,
-      "action_advice": "请关注原文细则，并提醒在途学生核对材料与时间节点。"
-    },
-    {
-      "title_en": "Registration/Replacement of Hong Kong Identity Card - Immigration Department",
-      "summary_en": "Registration/Replacement of Hong Kong Identity Card Immigration Department",
-      "summary_zh": "详情请参阅原文链接：Registration/Replacement of Hong Kong Identity Card - Immigration Department",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0waWJXWlNKR0F1OTIyUU96ZWR6SnVRVDJtd2tobGVWNWl3eFJ3Y1Zza3FXV29mTm5GX3NybE1vRlhWRHNlZVY3N0dfWjVaRmJQY01LVzU5MWo5NjJiSVRBa2F0b1RIYjYzVXc?oc=5",
-      "source_name": "Hong Kong Immigration Department",
-      "source_type": "immigration",
-      "country_id": "hk",
-      "country_name": "Hong Kong",
-      "country_flag": "🇭🇰",
-      "category": "Immigration policy",
-      "score": 5.0,
-      "action_advice": "请关注原文细则，并提醒在途学生核对材料与时间节点。"
+      "action_advice": "顾问建议：提醒学生和家长提前了解该数字档案核验服务的适用范围与办理流程，在回国前准备好相关学历学位材料，以便及时完成核验并避免影响后续认证与就业手续。"
     }
   ]
 }
